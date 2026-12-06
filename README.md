@@ -4,9 +4,9 @@
 
 **Language data engineering · Persona-aware Korean conversation synthesis**
 
-A Python pipeline that extends multi-session dialogue data through a LLaMA completion endpoint. It combines recent history, speaker profiles, and persona summaries, then saves generated dialogue with configuration metadata.
+Extend Korean multi-session conversations with LLaMA. Prompts use recent dialogue, speaker profiles, and persona summaries. Outputs include the dialogue and generation settings.
 
-## Design at a glance
+## Pipeline
 
 | Decision | Implemented behaviour |
 | :--- | :--- |
